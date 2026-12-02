@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 20 - Gestor de Tareas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="contenedor">
+    <h1>Gestor de Tareas</h1>
+
+    <form id="form-tarea" class="formulario" novalidate>
+      <input
+        type="text"
+        id="input-titulo"
+        placeholder="Escribe una nueva tarea..."
+        autocomplete="off"
+      >
+      <select id="select-prioridad" aria-label="Prioridad">
+        <option value="alta">Prioridad Alta</option>
+        <option value="media" selected>Prioridad Media</option>
+        <option value="baja">Prioridad Baja</option>
+      </select>
+      <button type="submit" id="btn-agregar">Agregar</button>
+    </form>
+
+    <p id="mensaje-error" class="error" aria-live="polite"></p>
+
+    <section id="resumen" class="resumen">
+      Total: 0 | Completadas: 0 | Pendientes: 0 | Avance: 0%
+    </section>
+
+    <ul id="lista-tareas" class="lista"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
